@@ -1,22 +1,58 @@
-# sv
+# Murder Mystery
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+**Interview suspects. Find the killer.**
 
-## Creating a project
+A browser-based murder mystery game where you interrogate LLM-powered suspects to solve a murder. Each suspect has a distinct personality, secrets, and an alibi — one of them is lying.
 
-If you're seeing this, you've probably already done this step. Congrats!
+## Features
+
+- **LLM-Powered Suspects** — Each suspect responds dynamically based on their personality, knowledge, and guilt
+- **Pressure System** — Guilty suspects crack under sustained questioning with the right evidence
+- **Evidence Confrontation** — Present physical evidence to suspects and watch their reactions
+- **Multiple Cases** — Hand-authored mysteries with different victims, suspects, and killers
+- **Replayable** — LLM variation means conversations differ each playthrough
+- **Dark Noir Aesthetic** — Minimal, text-focused UI with a detective noir theme
+
+## Prerequisites
+
+- [Node.js](https://nodejs.org/) (v18+)
+- [Ollama](https://ollama.ai/) running locally with a model (default: `glm4:9b`)
+
+## Quick Start
 
 ```sh
-# create a new project
-npx sv create my-app
+# Install dependencies
+npm install
+
+# Start Ollama (in another terminal)
+ollama serve
+
+# Pull the default model (if not already installed)
+ollama pull glm4:9b
+
+# Start the game
+npm run dev
 ```
 
-To recreate this project with the same configuration:
+Then open [http://localhost:5173](http://localhost:5173) in your browser.
 
-```sh
-# recreate this project
-npx sv create --template minimal --types ts --no-install C:/Users/timja/AppData/Local/Temp/sv-scaffold
-```
+## How to Play
+
+1. **Select a case** from the main menu
+2. **Read the briefing** — learn about the victim and circumstances
+3. **Interview suspects** — ask questions, note inconsistencies
+4. **Review evidence** — confront suspects with physical evidence
+5. **Take notes** — track alibis and contradictions
+6. **Make your accusation** — choose who you think is the killer
+7. **Get your rating** — based on questions asked, time taken, and evidence found
+
+## Tech Stack
+
+- **SvelteKit** (Svelte 5) + TypeScript
+- **Ollama** for local LLM inference
+- **Vite** for development and builds
+
+---
 
 ## Developing
 
