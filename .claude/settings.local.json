@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ollama.com)",
+      "WebFetch(domain:svelte.dev)",
+      "WebFetch(domain:github.com)",
+      "Bash(node:*)",
+      "Bash(npm:*)",
+      "Bash(where.exe:*)",
+      "Bash(cmd.exe /c \"where node\")",
+      "Bash(powershell.exe:*)",
+      "Bash(export PATH=\"$HOME/AppData/Local/Microsoft/WinGet/Links:$PATH\")",
+      "Bash(fnm install:*)",
+      "Bash(fnm use:*)",
+      "Bash(cmd.exe /c \"fnm install --lts && fnm use lts-latest && fnm current && node --version && npm --version\")",
+      "Bash(FNM=\"C:/Users/timja/AppData/Local/Microsoft/WinGet/Packages/Schniz.fnm_Microsoft.Winget.Source_8wekyb3d8bbwe/fnm.exe\")",
+      "Bash(\"$FNM\" install --lts)",
+      "Bash(\"$FNM\" default lts-latest)",
+      "Bash(\"$FNM\" current)",
+      "Bash(\"$FNM\" use lts-latest)",
+      "Bash(npx sv create:*)",
+      "Bash(curl:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}

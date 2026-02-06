@@ -1,0 +1,363 @@
+{
+	"id": "case-001",
+	"title": "The Gallery Murder",
+	"difficulty": "easy",
+	"setting": "The Whitmore Gallery, a prestigious art gallery in the city's cultural district. It is the night of the annual autumn exhibition opening — a black-tie affair attended by collectors, critics, and artists.",
+	"victim": {
+		"name": "Richard Whitmore",
+		"age": 58,
+		"occupation": "Gallery Owner",
+		"description": "Found slumped behind his mahogany desk in the private office on the second floor. Well-dressed in a charcoal three-piece suit. A half-finished glass of red wine sits on the desk beside a stack of financial documents.",
+		"causeOfDeath": "Blunt force trauma to the back of the head",
+		"timeOfDeath": "Between 9:00 PM and 10:00 PM",
+		"foundBy": "Elena Vasquez, the gallery curator",
+		"foundAt": "Private office, second floor of the Whitmore Gallery",
+		"background": "Wealthy gallery owner known for discovering emerging artists and turning them into stars. Recently rumoured to be in serious financial trouble. Had a reputation for being charming in public but ruthless in private dealings. Divorced twice. No children."
+	},
+	"suspects": [
+		{
+			"id": "suspect-elena",
+			"name": "Elena Vasquez",
+			"age": 34,
+			"occupation": "Gallery Curator",
+			"description": "Tall, sharp-featured woman in a black cocktail dress. Hair pinned up with a silver clasp. Composed and professional, but her eyes are red-rimmed. Holds a tissue in one hand.",
+			"personality": {
+				"traits": ["ambitious", "meticulous", "privately emotional", "proud"],
+				"motivation": "Career advancement and recognition as a serious art professional",
+				"fearOf": "Being seen as incompetent or merely decorative"
+			},
+			"relationshipToVictim": "Has worked as Richard's head curator for six years. Deeply respected his eye for talent, but recently discovered he was planning to sell the gallery to a hotel chain without telling her. She considered the gallery her life's work.",
+			"alibi": {
+				"claimed": "Was in the main exhibition hall greeting guests from 8:30 PM until 10:15 PM, when she went upstairs and found the body.",
+				"truth": "Left the hall at 9:20 PM and went upstairs to confront Richard about the sale. Found his office empty — the door was ajar but he was not there. She looked around briefly, then returned to the hall by 9:30 PM. She did not see anyone else upstairs.",
+				"witnesses": ["Several guests recall seeing her in the hall, but no one can specifically account for her between 9:15 and 9:35 PM", "A waiter named Diego saw her heading toward the stairs around 9:20"],
+				"holes": ["Cannot account for a 10-15 minute gap", "Was seen heading upstairs by a waiter", "Had strong motive due to the gallery sale"]
+			},
+			"secrets": [
+				"She knew about the planned gallery sale for two weeks and was furious about it",
+				"She has been secretly copying the gallery's client list and exhibition contacts to take to a competing gallery"
+			],
+			"knownFacts": [
+				"Richard seemed distracted and tense all evening, barely speaking to guests",
+				"She saw Marcus Hale arrive late, around 8:45 PM, looking agitated and disheveled",
+				"The caterers reported a broken window in the back stairwell earlier in the evening",
+				"Richard had been spending a lot of time with Diana recently, more than usual"
+			],
+			"rumoursAboutOthers": [
+				"Marcus and Richard had a very loud argument in the office last week — she could hear shouting but not the words",
+				"Diana was seen leaving Richard's office earlier in the evening looking upset, around 8:50 PM",
+				"James Cathcart published a scathing review of one of Richard's artists last month, and Richard threatened to have him blacklisted"
+			],
+			"isGuilty": false,
+			"interrogationNotes": {
+				"demeanorWhenCalm": "Professional and precise. Answers questions thoroughly but volunteers nothing extra. Maintains eye contact. Speaks in measured, complete sentences.",
+				"demeanorUnderPressure": "Becomes clipped and defensive. Her jaw tightens. Starts asking 'Is that relevant?' and 'I fail to see the connection.'",
+				"contradictions": [
+					"Will initially claim she had no idea about the gallery sale, then admit she knew if confronted with the fact that she was overheard arguing about it"
+				],
+				"crackingPoint": "",
+				"deflectionTactics": [
+					"Redirects conversation to the quality of the exhibition she curated",
+					"Points out that she was the one who discovered the body and called the police",
+					"Emphasizes her long loyalty to the gallery"
+				],
+				"emotionalTriggers": [
+					"Suggesting she was 'just an employee' to Richard",
+					"Implying the gallery meant nothing to her",
+					"Mentioning that she might be replaced"
+				]
+			},
+			"speechPattern": "Precise, cultured vocabulary. Uses art-world terminology naturally. Short declarative sentences when stressed. Never uses slang.",
+			"verbalTics": ["Pauses before answering difficult questions", "Says 'As I mentioned' when forced to repeat herself", "Touches the silver clasp in her hair when nervous"]
+		},
+		{
+			"id": "suspect-marcus",
+			"name": "Marcus Hale",
+			"age": 42,
+			"occupation": "Art Dealer and Investor",
+			"description": "Stocky man in an expensive but slightly rumpled navy suit. Loosened tie. Sweating despite the air conditioning. Keeps checking his phone. Gold cufflinks and a heavy watch.",
+			"personality": {
+				"traits": ["charming", "desperate", "calculating", "prone to panic"],
+				"motivation": "Maintaining his lavish lifestyle and reputation as a successful dealer",
+				"fearOf": "Financial ruin and public humiliation"
+			},
+			"relationshipToVictim": "Business partner and old friend. Marcus managed a private investment fund that the gallery's profits were channelled into. They had known each other for fifteen years. Recently, their relationship had soured badly over money.",
+			"alibi": {
+				"claimed": "Arrived at the gallery at 8:45 PM. Spent the evening mingling with collectors in the main hall and the garden terrace. Never went upstairs.",
+				"truth": "Arrived at 8:45, spent time in the main hall until about 9:25 PM, then slipped up the back stairwell to Richard's office. He confronted Richard about the financial audit Richard had ordered. The argument escalated. Marcus struck Richard with the marble bookend in a moment of rage. He wiped his fingerprints, left via the back stairwell, broke the window to make it look like an outside intruder, and returned to the hall by 9:45 PM.",
+				"witnesses": ["Several guests saw him arrive at 8:45", "No one can specifically place him between 9:25 and 9:45 PM", "A caterer saw him near the garden terrace around 9:50 PM, looking flushed"],
+				"holes": ["Cannot be verified in the hall during the critical window", "Arrived late and visibly agitated", "Was seen looking flushed and sweaty after the murder window", "Has a clear financial motive"]
+			},
+			"secrets": [
+				"He has been embezzling from the gallery's investment fund for over two years, siphoning approximately £200,000",
+				"Richard had discovered the embezzlement a week ago and ordered a full financial audit, threatening to go to the police",
+				"He broke the back stairwell window himself to suggest an outside intruder"
+			],
+			"knownFacts": [
+				"Richard had been increasingly stressed about the gallery's finances",
+				"He knows the layout of the building well, including the back stairwell",
+				"He saw Diana leaving the building briefly around 9:10 PM via the garden terrace"
+			],
+			"rumoursAboutOthers": [
+				"Elena was overheard on the phone discussing job offers at a rival gallery",
+				"He suspects Diana may have been having an affair with Richard, based on how much time they spent together",
+				"James Cathcart was seen taking photographs of financial documents in the gallery's business lounge earlier in the evening"
+			],
+			"isGuilty": true,
+			"interrogationNotes": {
+				"demeanorWhenCalm": "Overly friendly and cooperative. Leans forward. Uses first names. Tries to be helpful in a way that feels slightly performative.",
+				"demeanorUnderPressure": "Starts fidgeting with his cufflinks. Speech becomes faster. Begins sentences with 'Look, I'll be honest with you.' Sweats visibly. Tries to redirect blame toward others.",
+				"contradictions": [
+					"Claims he never went upstairs, but his shoe has a distinctive scuff from the back stairwell's broken tile",
+					"Says he and Richard were on good terms, but will eventually admit they argued last week if pressed",
+					"Claims he was on the terrace during the murder window, but no one can confirm this",
+					"Initially denies any financial issues, then admits to 'minor disagreements' about the fund"
+				],
+				"crackingPoint": "When confronted with the financial records AND the broken window evidence AND told that no intruder was seen — the combination of physical evidence and financial motive causes him to break down and confess that it was an accident, that he never meant to kill Richard",
+				"deflectionTactics": [
+					"Emphasizes his long friendship with Richard",
+					"Suggests the broken window means an outsider was responsible",
+					"Points suspicion toward Diana's emotional state",
+					"Offers to help with the investigation in any way he can"
+				],
+				"emotionalTriggers": [
+					"Mentioning the specific amount of money embezzled",
+					"Asking about the financial audit Richard ordered",
+					"Suggesting he planned the murder in advance (he insists it was spontaneous)",
+					"Mentioning prison or criminal charges"
+				]
+			},
+			"speechPattern": "Informal, conversational. Uses phrases like 'between you and me' and 'I'll level with you.' Tends toward longer answers when nervous, as if filling the silence.",
+			"verbalTics": ["Says 'Look' at the start of sentences when defensive", "Clears his throat before lying", "Laughs nervously at inappropriate moments"]
+		},
+		{
+			"id": "suspect-diana",
+			"name": "Diana Whitmore-Keane",
+			"age": 31,
+			"occupation": "Freelance Photographer",
+			"description": "Slim woman with dark curly hair and striking green eyes. Wearing a deep burgundy wrap dress. Looks exhausted, with dark circles under her eyes. Clutches a small leather handbag tightly.",
+			"personality": {
+				"traits": ["sensitive", "guarded", "artistic", "conflicted"],
+				"motivation": "Independence from her family name and recognition for her own artistic work",
+				"fearOf": "Being defined solely as Richard's niece and never escaping his shadow"
+			},
+			"relationshipToVictim": "Richard's niece — his younger sister's daughter. He helped fund her photography career and exhibited her work. They were close but their relationship was complicated. She recently learned she was the primary beneficiary of his will, which made her uncomfortable.",
+			"alibi": {
+				"claimed": "Was at the exhibition all evening. Stepped out to the garden terrace for fresh air around 9:00 PM and returned inside around 9:30 PM. Spent the rest of the evening in the ground floor lounge.",
+				"truth": "Went to Richard's office around 8:45 PM to tell him she didn't want to be in his will — she felt it was manipulative. They argued. She left his office at about 8:55 PM, upset and crying. She went to the garden terrace to compose herself. She did not return upstairs and did not see anyone in the office when she left.",
+				"witnesses": ["A guest saw her on the terrace around 9:10 PM, visibly emotional", "Marcus claims he saw her leaving the building around 9:10 PM"],
+				"holes": ["Was seen leaving Richard's office visibly upset before the murder", "Is the primary beneficiary of his will — financial motive", "Her timeline is vague and she was emotional"]
+			},
+			"secrets": [
+				"She and Richard had a bitter argument about the will — she told him she didn't want his money and accused him of using it to control her",
+				"She is struggling financially and despite saying she doesn't want the inheritance, she desperately needs it",
+				"She saw Marcus heading toward the back stairwell around 9:25 PM from the garden terrace but didn't think much of it at the time"
+			],
+			"knownFacts": [
+				"Richard was planning to sell the gallery, which would mean her exhibition space disappearing",
+				"She knows Elena was angry about the sale",
+				"Richard had been having health problems recently — stress-related",
+				"The marble bookends on Richard's desk were a gift from her mother"
+			],
+			"rumoursAboutOthers": [
+				"She heard Marcus and Richard arguing loudly about money last week when she visited the gallery",
+				"She thinks Elena has been planning to leave the gallery for a while — she overheard a phone call about a job offer",
+				"She noticed James Cathcart was unusually friendly to Richard tonight, which was odd given their public feud"
+			],
+			"isGuilty": false,
+			"interrogationNotes": {
+				"demeanorWhenCalm": "Quiet and thoughtful. Takes time to answer. Speaks softly. Makes good eye contact but looks away when discussing emotional topics.",
+				"demeanorUnderPressure": "Eyes fill with tears. Voice becomes shaky. She gets defensive about her independence and bristles at the suggestion she killed for money.",
+				"contradictions": [
+					"Initially claims she barely spoke to Richard that evening, then admits they had an argument when pressed about being seen leaving his office"
+				],
+				"crackingPoint": "",
+				"deflectionTactics": [
+					"Emphasizes that Richard was family and she loved him despite their differences",
+					"Points out that she's an artist, not a violent person",
+					"Becomes quiet and withdrawn rather than combative"
+				],
+				"emotionalTriggers": [
+					"Suggesting she killed Richard for the inheritance",
+					"Calling her relationship with Richard purely transactional",
+					"Mentioning her mother (Richard's sister), who passed away three years ago"
+				]
+			},
+			"speechPattern": "Soft-spoken, reflective. Uses metaphors and descriptive language. Pauses mid-sentence when emotions surface. Honest-sounding even when omitting details.",
+			"verbalTics": ["Says 'I don't know how to explain this' before revealing something personal", "Fidgets with the strap of her handbag", "Looks down at her hands when discussing Richard"]
+		},
+		{
+			"id": "suspect-james",
+			"name": "James Cathcart",
+			"age": 55,
+			"occupation": "Art Critic and Journalist",
+			"description": "Lean, angular man in a perfectly pressed dark grey suit with a burgundy pocket square. Wire-rimmed glasses. Carries a small leather notebook. Everything about him is deliberate and precise.",
+			"personality": {
+				"traits": ["intellectual", "sardonic", "observant", "vindictive"],
+				"motivation": "Professional reputation and the power of being a tastemaker in the art world",
+				"fearOf": "Irrelevance — being ignored or seen as past his prime"
+			},
+			"relationshipToVictim": "Professional adversary. James wrote a devastating review of one of Richard's protege artists last month, calling the work 'derivative and embarrassing.' Richard threatened to have James blacklisted from major galleries. They had been feuding publicly for months. Despite this, James attended the opening — he claimed it was professional obligation.",
+			"alibi": {
+				"claimed": "Spent the entire evening in the main hall and the business lounge, networking with collectors and taking notes for a column he's writing. Never went to the second floor.",
+				"truth": "This is mostly true. He was in the main hall and business lounge all evening. Around 9:15 PM he went to the business lounge and photographed some financial documents that were carelessly left on a side table — he was gathering material for an expose on the gallery's finances. He returned to the main hall by 9:25 PM and remained there. He genuinely did not go upstairs.",
+				"witnesses": ["Multiple guests and a bartender can place him in the lounge between 9:00 and 9:30", "He was seen taking photographs in the lounge, which he claims were of the artwork"],
+				"holes": ["Has a public feud with the victim", "Was photographing documents, which is suspicious", "Had motive based on professional rivalry"]
+			},
+			"secrets": [
+				"He was writing an expose article about the Whitmore Gallery's financial irregularities — he had a source feeding him information",
+				"His source was an anonymous emailer he now suspects was Marcus Hale, based on the type of financial details provided",
+				"He photographed financial documents in the business lounge that show discrepancies in the gallery's investment fund"
+			],
+			"knownFacts": [
+				"Richard was in serious financial trouble — his sources confirmed this",
+				"The gallery had an investment fund managed by Marcus Hale with suspicious returns",
+				"He saw Elena heading toward the stairs around 9:20 PM",
+				"Marcus arrived late and was visibly agitated",
+				"He noticed Marcus's shoes had a distinctive scuff mark when they spoke around 9:50 PM"
+			],
+			"rumoursAboutOthers": [
+				"He believes Marcus is hiding something financial — the investment fund numbers don't add up",
+				"He heard that Diana and Richard had a falling out recently",
+				"Elena told him in confidence weeks ago that she was considering leaving the gallery"
+			],
+			"isGuilty": false,
+			"interrogationNotes": {
+				"demeanorWhenCalm": "Analytical and slightly superior. Treats the interrogation like an interview he's conducting. Offers detailed observations unprompted. Seems to enjoy the intellectual exercise.",
+				"demeanorUnderPressure": "Becomes sharper and more sarcastic. Adjusts his glasses. Quotes his own published work. Gets offended if his professional integrity is questioned.",
+				"contradictions": [
+					"Claims the photos he took were of artwork, but if pressed admits they were of financial documents — he justifies this as journalism"
+				],
+				"crackingPoint": "",
+				"deflectionTactics": [
+					"Offers his own detailed theories about who the killer might be",
+					"Points out that his alibi is the strongest of the four suspects",
+					"Shares observations about the other suspects' behavior to redirect attention",
+					"Emphasizes that as a journalist, he observes — he doesn't participate"
+				],
+				"emotionalTriggers": [
+					"Calling his writing irrelevant or unread",
+					"Suggesting he's jealous of Richard's success",
+					"Implying he's a has-been in the art world"
+				]
+			},
+			"speechPattern": "Formal, precise, and slightly patronising. Uses complete sentences and occasional literary references. Speaks as if dictating prose. Dry wit that can turn cutting.",
+			"verbalTics": ["Adjusts his glasses before making a pointed observation", "Says 'If I may' before offering unsolicited analysis", "Refers to himself as 'one' instead of 'I' when being evasive"]
+		}
+	],
+	"evidence": [
+		{
+			"id": "evidence-marble-bookend",
+			"name": "Marble Bookend",
+			"description": "A heavy marble bookend shaped like a rearing horse, found on the floor near the desk. It has traces of blood and hair on one corner. One of a matching pair — the other remains on the desk.",
+			"foundAt": "On the floor of Richard's office, near the desk",
+			"relevance": "The murder weapon. The blood and hair match the victim. No usable fingerprints were found — it appears to have been wiped.",
+			"suspectReactions": {
+				"suspect-elena": "Winces and looks away. 'That was one of a pair. They were Italian marble. Richard treasured those — they were a gift from Diana's mother.'",
+				"suspect-marcus": "Goes pale and swallows hard. 'I... yes, I've seen those on his desk. Terrible. Just terrible.'",
+				"suspect-diana": "Her eyes fill with tears. 'My mother gave him those. Years ago, before she died. He kept them on his desk always.'",
+				"suspect-james": "Examines the description analytically. 'Heavy enough to do the job, certainly. Italian marble, if I'm not mistaken. The absence of fingerprints suggests presence of mind — not a crime of passion, or at least one followed by clear thinking.'"
+			},
+			"revealedDuringInterview": false,
+			"availableFromStart": true
+		},
+		{
+			"id": "evidence-broken-window",
+			"name": "Broken Window",
+			"description": "A window in the back stairwell between the first and second floors has been broken from the inside. Glass fragments are scattered on the exterior steps below. There are no signs of anyone climbing in.",
+			"foundAt": "Back stairwell of the gallery",
+			"relevance": "Staged to look like a break-in. The glass pattern proves it was broken from inside, not outside. Someone used this stairwell and wanted to create the appearance of an intruder.",
+			"suspectReactions": {
+				"suspect-elena": "Frowns. 'The caterers mentioned that earlier in the evening. I assumed it was an accident — perhaps someone bumped into it while carrying supplies.'",
+				"suspect-marcus": "'A broken window? Well, there you are then — someone broke in. An outsider. That's what I've been saying.'",
+				"suspect-diana": "'I didn't know about that. The back stairwell? I don't usually go that way. Richard sometimes used it when he wanted to avoid the crowd.'",
+				"suspect-james": "'Broken from the inside, you say? How very convenient. Someone wanted this to look like a burglary. That suggests premeditation — or at least quick thinking after the fact.'"
+			},
+			"revealedDuringInterview": false,
+			"availableFromStart": true
+		},
+		{
+			"id": "evidence-financial-records",
+			"name": "Financial Records",
+			"description": "A stack of documents on Richard's desk showing the gallery's investment fund managed by Marcus Hale. Several entries are circled in red ink, with Richard's handwritten note: 'AUDIT — WHERE IS THE MONEY?' The records suggest approximately £200,000 is unaccounted for.",
+			"foundAt": "On the desk in Richard's office",
+			"relevance": "Establishes Marcus's motive. Richard had discovered the embezzlement and was demanding an audit. These are the documents Richard was reviewing when he was killed.",
+			"suspectReactions": {
+				"suspect-elena": "'Financial records? I knew the gallery was having money troubles, but Richard never shared the specifics with me. He was very private about the business side.'",
+				"suspect-marcus": "Visibly rattled, loosens his collar. 'Look, every investment fund has fluctuations. Richard didn't understand how these things work. There's nothing irregular about those numbers.'",
+				"suspect-diana": "'Richard mentioned money problems to me once, but he didn't go into detail. He said someone had let him down. I assumed he meant the market.'",
+				"suspect-james": "Leans forward with interest. 'Now that is very revealing. I've been investigating those very same irregularities. Someone has been siphoning money from that fund. I have sources.'"
+			},
+			"revealedDuringInterview": false,
+			"availableFromStart": true
+		},
+		{
+			"id": "evidence-wine-glass",
+			"name": "Wine Glass",
+			"description": "A half-finished glass of red wine on the desk. Only Richard's fingerprints are on it. No sign of a second glass — the victim was drinking alone or his companion took their glass.",
+			"foundAt": "On the desk in Richard's office",
+			"relevance": "Minor evidence. Richard was relaxed enough to be drinking, suggesting he knew his killer or was not immediately alarmed by their presence.",
+			"suspectReactions": {
+				"suspect-elena": "'Richard always had a glass of wine in his office during events. He said it helped him deal with the socialising.'",
+				"suspect-marcus": "'Richard and I used to share a bottle up there during these openings. Old habit. But I wasn't there tonight, as I said.'",
+				"suspect-diana": "'He drank too much lately. I worried about him. The stress was eating him alive.'",
+				"suspect-james": "'Only one glass? Either his visitor didn't stay for pleasantries, or they were smart enough to take their glass with them. Interesting.'"
+			},
+			"revealedDuringInterview": false,
+			"availableFromStart": true
+		},
+		{
+			"id": "evidence-scuff-mark",
+			"name": "Scuff Mark on Back Stairwell",
+			"description": "A distinctive reddish-brown scuff mark on the broken tile of the back stairwell landing. It appears to be from a shoe sole. The tile has been cracked for weeks according to maintenance staff.",
+			"foundAt": "Back stairwell, second floor landing",
+			"relevance": "Can be matched to Marcus's shoes. He claims he never went upstairs, but this scuff mark matches the sole pattern of his shoes.",
+			"suspectReactions": {
+				"suspect-elena": "'I'm not surprised the back stairs are in poor shape. Richard kept putting off repairs. I don't use that stairwell myself.'",
+				"suspect-marcus": "Shifts uncomfortably and glances down at his shoes. 'A scuff mark? Could be anyone's. Those stairs get foot traffic from the catering staff all evening.'",
+				"suspect-diana": "'I noticed Marcus's shoes had a mark on them when I saw him later in the evening. I remember because they were obviously expensive shoes and it seemed odd.'",
+				"suspect-james": "'A very specific observation. One does wonder whose shoe left that mark. I'd suggest checking everyone's soles — particularly anyone who claims they never used those stairs.'"
+			},
+			"revealedDuringInterview": false,
+			"availableFromStart": false
+		},
+		{
+			"id": "evidence-phone-records",
+			"name": "Richard's Phone Records",
+			"description": "Richard's phone shows a text message sent at 9:05 PM to Marcus Hale: 'We need to talk tonight. I've seen the audit numbers. Come to my office. Don't make me come find you.'",
+			"foundAt": "Richard's mobile phone, found on his desk",
+			"relevance": "Proves Richard summoned Marcus to his office on the night of the murder, directly contradicting Marcus's claim that he never went upstairs.",
+			"suspectReactions": {
+				"suspect-elena": "'Richard texted Marcus? About audit numbers? I had no idea Richard was looking into the finances that closely.'",
+				"suspect-marcus": "His face drains of colour. 'I... I didn't... Look, yes, I got that text. But I didn't go up. I was going to talk to him tomorrow. I swear.'",
+				"suspect-diana": "'So Richard was confronting someone about money that night? And Marcus just happened to be late and nervous? That seems significant.'",
+				"suspect-james": "'Well now. A summons to the office, concerning audit numbers, sent to the man who manages the fund. And less than an hour later, Richard is dead. If I may say, the narrative rather writes itself.'"
+			},
+			"revealedDuringInterview": false,
+			"availableFromStart": false
+		}
+	],
+	"timeline": [
+		{ "time": "7:00 PM", "event": "Gallery doors open for the autumn exhibition opening", "knownBy": ["suspect-elena", "suspect-marcus", "suspect-diana", "suspect-james"], "isPublicKnowledge": true },
+		{ "time": "8:45 PM", "event": "Diana visits Richard's office to argue about the will. Marcus arrives at the gallery, visibly agitated", "knownBy": ["suspect-diana", "suspect-elena"], "isPublicKnowledge": false },
+		{ "time": "8:55 PM", "event": "Diana leaves Richard's office upset, goes to the garden terrace", "knownBy": ["suspect-diana"], "isPublicKnowledge": false },
+		{ "time": "9:00 PM", "event": "Richard retreats to his office with a glass of wine", "knownBy": ["suspect-elena", "suspect-diana"], "isPublicKnowledge": false },
+		{ "time": "9:05 PM", "event": "Richard texts Marcus: 'We need to talk tonight. Come to my office.'", "knownBy": ["suspect-marcus"], "isPublicKnowledge": false },
+		{ "time": "9:15 PM", "event": "James Cathcart goes to the business lounge, photographs financial documents", "knownBy": ["suspect-james"], "isPublicKnowledge": false },
+		{ "time": "9:20 PM", "event": "Elena goes upstairs to confront Richard, finds his office empty (he may have stepped out briefly)", "knownBy": ["suspect-elena"], "isPublicKnowledge": false },
+		{ "time": "9:25 PM", "event": "Marcus slips up the back stairwell to Richard's office. Diana sees him from the terrace", "knownBy": ["suspect-marcus", "suspect-diana"], "isPublicKnowledge": false },
+		{ "time": "9:30 PM", "event": "Elena returns to the main hall. In the office, Marcus and Richard argue about the embezzlement", "knownBy": ["suspect-elena", "suspect-marcus"], "isPublicKnowledge": false },
+		{ "time": "9:35 PM", "event": "Marcus strikes Richard with the marble bookend. Richard dies", "knownBy": ["suspect-marcus"], "isPublicKnowledge": false },
+		{ "time": "9:40 PM", "event": "Marcus wipes his fingerprints, breaks the stairwell window, and descends the back stairs", "knownBy": ["suspect-marcus"], "isPublicKnowledge": false },
+		{ "time": "9:45 PM", "event": "Marcus returns to the main hall via the garden terrace, looking flushed", "knownBy": ["suspect-marcus"], "isPublicKnowledge": false },
+		{ "time": "10:15 PM", "event": "Elena goes upstairs and discovers Richard's body. She screams and calls the police", "knownBy": ["suspect-elena", "suspect-marcus", "suspect-diana", "suspect-james"], "isPublicKnowledge": true }
+	],
+	"solution": {
+		"guiltyId": "suspect-marcus",
+		"method": "Marcus struck Richard with the marble bookend during a confrontation about the embezzlement. It was not premeditated — Marcus came to negotiate or plead, but Richard was immovable and threatened to call the police. In a moment of panic and rage, Marcus grabbed the nearest heavy object and struck Richard from behind as Richard reached for his phone.",
+		"motive": "Richard had discovered that Marcus had been embezzling approximately £200,000 from the gallery's investment fund over two years. Richard texted Marcus to come to his office that night, threatening to expose him. Marcus killed him to prevent exposure, prosecution, and the total destruction of his career and reputation.",
+		"keyEvidence": ["evidence-financial-records", "evidence-broken-window", "evidence-phone-records", "evidence-scuff-mark"],
+		"fullNarrative": "Marcus Hale had been living beyond his means for years, funding his lifestyle by quietly siphoning money from the gallery's investment fund he managed for Richard. For two years, creative accounting kept the theft hidden. But Richard, facing his own financial pressures and considering selling the gallery, ordered a thorough audit. A week before the exhibition, Richard confronted Marcus with the discrepancies. Marcus begged for time to 'sort it out,' but Richard was furious and gave him until the end of the month.\n\nOn the night of the exhibition, Richard's patience ran out. He texted Marcus at 9:05 PM, summoning him to his office. Marcus, who had arrived late and already anxious, tried to ignore the message but couldn't. Around 9:25 PM, he slipped up the back stairwell to avoid being seen.\n\nIn the office, Richard told Marcus he was calling the police in the morning. Marcus pleaded, offered to repay everything, but Richard was done. When Richard turned to pick up his phone, Marcus — in a moment of pure desperation — grabbed the marble bookend from the desk and struck Richard on the back of the head. Richard collapsed and died within minutes.\n\nPanicking, Marcus wiped his fingerprints from the bookend, took Richard's second wine glass (they had been drinking together), and descended the back stairwell. On the way down, he deliberately broke the window to suggest a break-in. He scraped his expensive shoe on the broken tile but didn't notice. He emerged from the garden entrance and blended back into the crowd by 9:45 PM, sweating and shaken but forcing a smile.\n\nDiana, who had been on the garden terrace, glimpsed Marcus heading toward the back stairwell at 9:25 PM but thought nothing of it. Elena, who had gone upstairs at 9:20 PM and found the office empty (Richard may have been in the hallway or washroom), returned downstairs without seeing anything. James Cathcart, occupied in the business lounge with his own agenda, provided the unwitting detail about Marcus's scuffed shoes.\n\nAt 10:15 PM, Elena went upstairs to check on Richard and found him dead."
+	},
+	"briefing": "You've been called to the Whitmore Gallery at 10:30 PM. What should have been a glittering evening — the annual autumn exhibition opening — has ended in tragedy.\n\nRichard Whitmore, the 58-year-old owner of the gallery, has been found dead in his private office on the second floor. He was struck on the back of the head with a marble bookend from his own desk. The estimated time of death is between 9:00 PM and 10:00 PM.\n\nThe body was discovered by the gallery's curator, Elena Vasquez, at 10:15 PM. The gallery was hosting approximately 80 guests for the opening, but only a handful had access to the second floor.\n\nFour individuals have been identified as persons of interest. Each had the opportunity, and each had a reason to want Richard Whitmore dead.\n\nThe gallery has been sealed. The guests have been sent home. The four suspects are waiting to be interviewed.\n\nStudy the evidence. Question the suspects. Find the killer."
+}
